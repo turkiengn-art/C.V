@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>سيرة ذاتية | تركي الشميري</title>
+    <!-- Font Awesome (الأيقونات) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f0f2f5;
+            font-family: 'Segoe UI', 'Tahoma', 'Tajawal', sans-serif;
+            padding: 40px 20px;
+            color: #1e2a3e;
+        }
+
+        /* الحاوية الرئيسية */
+        .resume {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 24px;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        /* الشريط الجانبي (الجهة اليمنى) */
+        .sidebar {
+            background: #0b2b3b;
+            color: #e6f7ff;
+            flex: 1.2;
+            min-width: 260px;
+            padding: 30px 20px;
+        }
+
+        .profile-icon {
+            text-align: center;
+            font-size: 80px;
+            margin-bottom: 20px;
+            color: #ffc107;
+        }
+
+        .sidebar h3 {
+            font-size: 1.3rem;
+            border-bottom: 2px solid #ffc107;
+            display: inline-block;
+            margin: 25px 0 15px 0;
+            padding-bottom: 5px;
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info i {
+            width: 28px;
+            color: #ffc107;
+        }
+
+        .skills-list {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .skills-list li {
+            background: rgba(255,255,255,0.1);
+            margin: 8px 0;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        /* القسم الرئيسي */
+        .main-content {
+            flex: 2.5;
+            padding: 30px 28px;
+            background: white;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: #0b2b3b;
+            border-right: 6px solid #ffc107;
+            padding-right: 18px;
+            margin-bottom: 25px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            font-size: 1.5rem;
+            color: #0b2b3b;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+        }
+
+        .section h2 i {
+            color: #ffc107;
+            font-size: 1.4rem;
+        }
+
+        .timeline-item {
+            margin-bottom: 18px;
+            padding-right: 12px;
+            border-right: 3px solid #ffc107;
+        }
+
+        .timeline-item h4 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: #0b2b3b;
+        }
+
+        .timeline-item p {
+            font-size: 0.9rem;
+            color: #2d3e50;
+            margin: 4px 0;
+        }
+
+        .item-meta {
+            font-size: 0.8rem;
+            color: #6c757d;
+            margin-top: 4px;
+        }
+
+        .referees p {
+            background: #f8f9fa;
+            padding: 12px;
+            border-radius: 14px;
+            margin-bottom: 12px;
+        }
+
+        /* للشاشات الصغيرة */
+        @media (max-width: 750px) {
+            body {
+                padding: 15px;
+            }
+            .resume {
+                flex-direction: column;
+                border-radius: 20px;
+            }
+            .header h1 {
+                font-size: 1.8rem;
+            }
+        }
+
+        /* زر الطباعة (اختياري) */
+        .print-btn {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .print-btn button {
+            background: #0b2b3b;
+            border: none;
+            padding: 10px 28px;
+            color: white;
+            font-size: 1rem;
+            border-radius: 40px;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        .print-btn button:hover {
+            background: #ffc107;
+            color: #0b2b3b;
+        }
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .print-btn {
+                display: none;
+            }
+            .sidebar {
+                background: #f1f1f1;
+                color: black;
+            }
+            .skills-list li {
+                background: #e9ecef;
+                color: black;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume">
+    <!-- الشريط الجانبي -->
+    <aside class="sidebar">
+        <div class="profile-icon">
+            <i class="fas fa-user-circle"></i>
+        </div>
+        <h3>المعلومات الشخصية</h3>
+        <div class="contact-info">
+            <p><i class="fas fa-user"></i> تركي احمد مقبل غالب الشميري</p>
+            <p><i class="fas fa-map-marker-alt"></i> محافظة تعز - اليمن</p>
+            <p><i class="fas fa-phone"></i> 0967739617393</p>
+            <p><i class="fas fa-envelope"></i> turki.engen@gmail.com</p>
+            <p><i class="fas fa-venus-mars"></i> ذكر</p>
+            <p><i class="fas fa-calendar-alt"></i> 1990/01/01</p>
+        </div>
+
+        <h3>المهارات والقدرات</h3>
+        <ul class="skills-list">
+            <li>العمل لساعات طويلة وتحت الظروف الصعبة</li>
+            <li>العمل باستقلالية وبروح الفريق الواحد</li>
+            <li>استخدام برامج الأوفيس (Excel, Word, PowerPoint)</li>
+            <li>إجادة استخدام الانترنت</li>
+            <li>مهارة الإقناع وتحليل المشكلات</li>
+            <li>القراءة والكتابة بكفاءة عالية</li>
+        </ul>
+
+        <h3>اللغات</h3>
+        <ul class="skills-list">
+            <li>العربية (اللغة الأم)</li>
+            <li>الإنجليزية (متوسط)</li>
+        </ul>
+    </aside>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+        <div class="header">
+            <h1>سيرة ذاتية</h1>
+        </div>
+
+        <section class="section">
+            <h2><i class="fas fa-graduation-cap"></i> المؤهلات الأكاديمية</h2>
+            <div class="timeline-item">
+                <h4>بكالوريوس نظم معلومات إدارية (المستوى الرابع)</h4>
+                <p>جامعة الحكمة - تعز اليمن</p>
+                <p class="item-meta">اغسطس 2023 - حتى الآن</p>
+            </div>
+            <div class="timeline-item">
+                <h4>دبلوم كهرباء عام</h4>
+                <p>المعهد التقني الصناعي / الحوبان - تعز / اليمن</p>
+                <p class="item-meta">2013 - حتى الآن</p>
+            </div>
+            <div class="timeline-item">
+                <h4>ثانوية عامة</h4>
+                <p>مدرسة العامر الثانوية مقبنة - تعز / اليمن</p>
+                <p class="item-meta">2009 - 2012</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2><i class="fas fa-award"></i> الدورات التدريبية</h2>
+            <div class="timeline-item"><h4>دورة السلامة الكهربائية</h4><p>أكاديمية السعيد - الحوبان / تعز</p><p class="item-meta">2023/08</p></div>
+            <div class="timeline-item"><h4>دورة التحكم المنطقي المبرمج</h4><p>أكاديمية السعيد - الحوبان / تعز</p><p class="item-meta">2023/05</p></div>
+            <div class="timeline-item"><h4>دورة محركات التيار المتردد</h4><p>أكاديمية السعيد - الحوبان / تعز</p><p class="item-meta">2022/05</p></div>
+            <div class="timeline-item"><h4>دورة محركات التيار المستمر</h4><p>أكاديمية السعيد - الحوبان / تعز</p><p class="item-meta">2022/07</p></div>
+            <div class="timeline-item"><h4>دورة الغلايات البخارية</h4><p>أكاديمية السعيد - الحوبان / تعز</p><p class="item-meta">2021/12</p></div>
+            <div class="timeline-item"><h4>دورة ضواغط الهواء</h4><p>أكاديمية السعيد - الحوبان / تعز</p><p class="item-meta">2020/09</p></div>
+            <div class="timeline-item"><h4>ثلاث دورات لغة انجليزية</h4><p>معهد يمن تك - الحوبان / تعز</p><p class="item-meta">2019/06</p></div>
+        </section>
+
+        <section class="section">
+            <h2><i class="fas fa-desktop"></i> الدورات الإلكترونية</h2>
+            <div class="timeline-item"><h4>دورة الموارد البشرية</h4><p>منصة تنوير</p><p class="item-meta">2022/5م</p></div>
+            <div class="timeline-item"><h4>دورة السلامة والصحة المهنية</h4><p>منصة تنوير</p><p class="item-meta">2022/3م</p></div>
+            <div class="timeline-item"><h4>دورة برامج الاكسل - الوورد - بوربوينت</h4><p>منصة تنوير</p><p class="item-meta">2021/6م</p></div>
+        </section>
+
+        <section class="section">
+            <h2><i class="fas fa-briefcase"></i> الخبرات</h2>
+            <div class="timeline-item"><h4>فني صيانة كهربائية وميكانيكية - محطة القوى</h4><p>شركة الاسفنج والبلاستيك - الحوبان / تعز</p><p class="item-meta">2019م - حتى الآن</p></div>
+            <div class="timeline-item"><h4>فني صيانة كهربائية - مصنع الاسفنج والأوراق الصحية</h4><p>شركة الاسفنج والبلاستيك - الحوبان / تعز</p><p class="item-meta">2017م - 2018م</p></div>
+            <div class="timeline-item"><h4>مشغل انتاج في مصنع الإسفنج</h4><p>شركة الاسفنج والبلاستيك - الحوبان / تعز</p><p class="item-meta">2013م - 2016م</p></div>
+            <div class="timeline-item"><h4>عامل انتاج في مصنع البلاستيك</h4><p>شركة الاسفنج والبلاستيك - الحوبان / تعز</p><p class="item-meta">2011م - 2012م</p></div>
+        </section>
+
+        <section class="section referees">
+            <h2><i class="fas fa-users"></i> المعرفون</h2>
+            <p><strong>م. إبراهيم حمود المجيدي</strong> - المعهد التقني الصناعي / الحوبان<br>ت: +00967777458120</p>
+            <p><strong>م. عبد الباسط محمد عبيد</strong> - مسؤول محطة القوى في شركة الاسفنج والبلاستيك<br>ت: +00967776311521</p>
+        </section>
+    </main>
+</div>
+
+<div class="print-btn">
+    <button onclick="window.print();"><i class="fas fa-print"></i> طباعة السيرة الذاتية</button>
+</div>
+
+<script>
+    // مجرد تحذير بسيط عند تحميل الصفحة
+    console.log("السيرة الذاتية الحديثة جاهزة!");
+</script>
+</body>
+</html>
